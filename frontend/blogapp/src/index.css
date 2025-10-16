@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body {
+  font-family: -apple-system, Roboto, Helvetica, Arial, sans-serif,
+    "Apple Color Emoji";
+  @apply bg-gray-100 text-gray-800;
+}
+
+.container {
+  @apply max-w-4xl mx-auto px-4;
+}
